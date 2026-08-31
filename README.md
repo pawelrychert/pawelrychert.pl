@@ -1,0 +1,1 @@
+# pawelrychert.pl
